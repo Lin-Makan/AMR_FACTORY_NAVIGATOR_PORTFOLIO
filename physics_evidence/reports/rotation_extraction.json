@@ -1,0 +1,26 @@
+{
+  "recording": "rotation",
+  "file": "/home/user/amr_mcap_download/AMR_TWO_MIN_ROTATION_20261030_161316/AMR_TWO_MIN_ROTATION_20261030_161316_0.mcap",
+  "file_size_bytes": 31433833,
+  "topics": {
+    "/diff_drive_controller/cmd_vel": "geometry_msgs/msg/TwistStamped",
+    "/robot_description": "std_msgs/msg/String",
+    "/tf_static": "tf2_msgs/msg/TFMessage",
+    "/scan": "sensor_msgs/msg/LaserScan",
+    "/clock": "rosgraph_msgs/msg/Clock",
+    "/tf": "tf2_msgs/msg/TFMessage",
+    "/joint_states": "sensor_msgs/msg/JointState",
+    "/diff_drive_controller/odom": "nav_msgs/msg/Odometry"
+  },
+  "message_counts": {
+    "/joint_states": 16596,
+    "/diff_drive_controller/odom": 8299,
+    "/tf": 11331,
+    "/clock": 165940,
+    "/robot_description": 1,
+    "/tf_static": 1,
+    "/scan": 1659,
+    "/diff_drive_controller/cmd_vel": 1866
+  },
+  "decode_errors": {}
+}

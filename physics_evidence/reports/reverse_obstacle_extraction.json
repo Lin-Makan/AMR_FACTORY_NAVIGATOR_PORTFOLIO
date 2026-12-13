@@ -1,0 +1,26 @@
+{
+  "recording": "reverse_obstacle",
+  "file": "/home/user/amr_mcap_download/AMR_REVERSE_OBSTACLE_ROTATION_20261030_162531/AMR_REVERSE_OBSTACLE_ROTATION_20261030_162531_0.mcap",
+  "file_size_bytes": 39264915,
+  "topics": {
+    "/diff_drive_controller/cmd_vel": "geometry_msgs/msg/TwistStamped",
+    "/diff_drive_controller/odom": "nav_msgs/msg/Odometry",
+    "/joint_states": "sensor_msgs/msg/JointState",
+    "/scan": "sensor_msgs/msg/LaserScan",
+    "/clock": "rosgraph_msgs/msg/Clock",
+    "/tf": "tf2_msgs/msg/TFMessage",
+    "/tf_static": "tf2_msgs/msg/TFMessage",
+    "/robot_description": "std_msgs/msg/String"
+  },
+  "message_counts": {
+    "/robot_description": 1,
+    "/tf_static": 1,
+    "/clock": 207741,
+    "/tf": 14184,
+    "/scan": 2077,
+    "/joint_states": 20760,
+    "/diff_drive_controller/odom": 10378,
+    "/diff_drive_controller/cmd_vel": 1818
+  },
+  "decode_errors": {}
+}
